@@ -1,6 +1,5 @@
 node_modules/
 .next/
 out/
-.netlify/
 .env*
 .DS_Store
