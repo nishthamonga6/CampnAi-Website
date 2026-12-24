@@ -1,0 +1,10 @@
+export default function Work() {
+  return (
+    <section id="work"><div className="in"><div className="hd"><h2>Campaigns</h2><p>Creator work, with the numbers attached. 1,700+ content pieces live.</p></div><div className="gr">
+    <article className="k" style={{ '--a': '#D6F2C2', '--d': '#B4DD9B' }}><header><h3>Denver</h3><p>1,000+ creators in a pan-India barter campaign, paid in product.</p></header><figure><img className="p1" src="/img/denver1.jpg" alt="Creator holding a Denver perfume bottle" /><img className="p2" src="/img/denver2.jpg" alt="Creator looking at a Denver perfume" /><figcaption><b>1.08M</b>views</figcaption></figure></article>
+    <article className="k" style={{ '--a': '#E3DAFF', '--d': '#C6B6F7' }}><header><h3>Super.money</h3><p>Five creators for Big Billion Days, at ₹0.07 a view.</p></header><figure><img className="p1" src="/img/sm1.jpg" alt="Creator pointing at the Super.money app" /><img className="p2" src="/img/sm2.jpg" alt="Creator with a laptop showing a sale" /><figcaption><b>2M+</b>views</figcaption></figure></article>
+    <article className="k" style={{ '--a': '#9EC0FF', '--d': '#7BA4F0' }}><header><h3>Navi UPI</h3><p>Performance ads, with every script and concept handled by us.</p></header><figure><img className="p1" src="/img/navi1.jpg" alt="Creator talking to camera for Navi UPI" /><img className="p2" src="/img/navi2.jpg" alt="Navi UPI reel reading Safe, Simple, Rewarding" /><figcaption><b>20</b>creators</figcaption></figure></article>
+    <article className="k" style={{ '--a': '#FFC9A8', '--d': '#F5A67C' }}><header><h3>Envy</h3><p>Creators in the room and on the feed for the Baddie Club party.</p></header><figure><img className="p1" src="/img/baddie.jpg" alt="Two creators at the Envy Baddie Club" /><img className="p2" src="/img/party.jpg" alt="Group of creators at the Envy party" /><figcaption><b>Event</b>creator coverage</figcaption></figure></article>
+    </div></div><div id="logos"><p>Some of the brands we’ve worked with</p><div id="lr"></div></div></section>
+  );
+}

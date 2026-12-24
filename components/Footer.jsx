@@ -1,0 +1,6 @@
+export default function Footer() {
+  return (
+    <footer><div className="in"><div className="fc"><div><h3>Company</h3><a href="#approach">Approach</a><a href="#work">Work</a><a href="#cost">Speed and cost</a><a href="#os">CampnAI OS</a></div><div><h3>New business</h3><a href="mailto:info@campnai.com">info@campnai.com</a><a href="tel:+916005352871">+91 60053 52871</a></div><div><h3>Office</h3><span>Gurgaon</span></div></div>
+    <div className="wm" aria-hidden="true"><span>C</span><span>a</span><span>m</span><span>p</span><span>n</span><span>A</span><span>I</span></div><div className="fl"><b>Every rupee, working <i>harder.</i></b><span>© 2026 CampnAI</span></div></div></footer>
+  );
+}
