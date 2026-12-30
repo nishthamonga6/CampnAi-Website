@@ -4,6 +4,7 @@ import Numbers from '../components/Numbers';
 import Approach from '../components/Approach';
 import Services from '../components/Services';
 import Work from '../components/Work';
+import Testimonials from '../components/Testimonials';
 import Cost from '../components/Cost';
 import CampaignOS from '../components/CampaignOS';
 import CreatorSearch from '../components/CreatorSearch';
@@ -20,6 +21,7 @@ export default function Page() {
       <Approach />
       <Services />
       <Work />
+      <Testimonials />
       <Cost />
       <CampaignOS />
       <CreatorSearch />

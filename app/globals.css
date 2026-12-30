@@ -119,6 +119,15 @@ h1{font-size:clamp(44px,min(7.2vw,11.5vh),104px);line-height:.98!important}h1 i{
 #logos img{height:42px;width:auto;max-width:none;mix-blend-mode:multiply}#logos img[src*=denver]{height:66px}@keyframes mq{to{transform:translateX(calc(-50% - 32px))}}
 @media(max-width:760px){.gr,.k.wide{grid-template-columns:minmax(0,1fr)}.k figure img{width:190px;height:360px}.k figure{height:360px}.k header{min-height:0}}
 
+/* Testimonials */
+#said{background:#fff;color:#000;padding:0 0 clamp(72px,10vw,130px)}#said .hd{text-align:center;margin-bottom:clamp(30px,4vw,54px)}
+#qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+#qs figure{margin:0}#qs blockquote{margin:0;background:var(--a);border-radius:34px 34px 34px 8px;padding:clamp(24px,2.4vw,34px);font-size:clamp(19px,1.55vw,22px);line-height:1.4;letter-spacing:-.015em}
+#qs blockquote i{display:block;font-size:clamp(40px,4.2vw,62px);line-height:1;margin-bottom:18px;letter-spacing:-.03em}
+#qs figcaption{padding:18px 8px 0;line-height:1.35}#qs b{display:block;font-size:19px}
+#qs figure:nth-child(2){margin-top:56px}#qs figure:nth-child(3){margin-top:16px}
+@media(max-width:860px){#qs{grid-template-columns:minmax(0,1fr);gap:30px}#qs figure:nth-child(n){margin-top:0}#qs figure:nth-child(2){margin-left:22px}}
+
 /* Speed and cost */
 #cost{background:#fff;color:#000;padding-bottom:clamp(72px,10vw,130px)}
 #cost .gr{align-items:stretch}.x{border-radius:34px;padding:clamp(26px,3.4vw,46px);display:flex;flex-direction:column}
