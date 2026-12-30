@@ -7,3 +7,22 @@ services:
     envVars:
       - key: NODE_VERSION
         value: "22"
+      - key: NEXT_PUBLIC_API_URL
+        value: https://campnai-api.onrender.com
+  # Saves contact form briefs to MongoDB.
+  - type: web
+    name: campnai-api
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: api
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: MONGODB_DB
+        value: campnai_website
+      - key: MONGODB_URI
+        sync: false # secret: set in the Render dashboard, never here

@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "npx serve out"
+    "start": "npx serve out",
+    "preview": "next build && cd api && npm install && SERVE_DIR=../out node --env-file=.env server.js"
   },
   "dependencies": {
     "next": "^16.5.3",
