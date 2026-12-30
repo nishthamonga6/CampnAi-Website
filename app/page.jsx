@@ -2,6 +2,7 @@ import Nav from '../components/Nav';
 import Hero from '../components/Hero';
 import Numbers from '../components/Numbers';
 import Approach from '../components/Approach';
+import Services from '../components/Services';
 import Work from '../components/Work';
 import Cost from '../components/Cost';
 import CampaignOS from '../components/CampaignOS';
@@ -17,6 +18,7 @@ export default function Page() {
       <Hero />
       <Numbers />
       <Approach />
+      <Services />
       <Work />
       <Cost />
       <CampaignOS />
